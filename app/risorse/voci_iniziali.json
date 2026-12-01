@@ -1,0 +1,192 @@
+[
+ {
+  "titolo": "Blu di Prussia",
+  "area": "storia della scienza",
+  "contesto": "La scoperta accidentale del primo grande pigmento sintetico moderno (Diesbach, Dippel, primi del Settecento) e il suo legame con il cianuro. Da «Quando abbiamo smesso di capire il mondo» di Labatut."
+ },
+ {
+  "titolo": "Bachicoltura e riforma agraria prussiana",
+  "area": "storia della scienza",
+  "contesto": "Il progetto di Johann Leonhard Frisch per diffondere gelsi e allevamento dei bachi da seta in Prussia sotto Federico Guglielmo I: scienza applicata e politica economica di Stato nel Settecento."
+ },
+ {
+  "titolo": "Catalogazione degli insetti tedeschi di Frisch",
+  "area": "storia della scienza",
+  "contesto": "L'opera in tredici volumi di Johann Leonhard Frisch sugli insetti della Germania: la nascita dell'entomologia descrittiva e dell'inventario sistematico delle specie."
+ },
+ {
+  "titolo": "Estrazione dell'oro dall'acqua di mare",
+  "area": "storia della scienza",
+  "contesto": "Il programma di Fritz Haber per pagare le riparazioni tedesche dopo la Prima guerra mondiale estraendo oro dal mare, e il suo fallimento: un grande errore di misura."
+ },
+ {
+  "titolo": "Armi chimiche nella Prima guerra mondiale",
+  "area": "etica della scienza",
+  "contesto": "Fritz Haber e l'impiego bellico del cloro e degli altri gas: la responsabilità dello scienziato e la nascita delle norme internazionali contro le armi chimiche. Solo storia ed etica, nessun dettaglio tecnico."
+ },
+ {
+  "titolo": "Processo Haber-Bosch",
+  "area": "storia della scienza",
+  "contesto": "La fissazione dell'azoto e la sintesi dell'ammoniaca (Haber, Bosch): fertilizzanti che nutrono miliardi di persone e, insieme, esplosivi. Una delle conquiste più ambivalenti della chimica."
+ },
+ {
+  "titolo": "Soluzione di Schwarzschild e buchi neri",
+  "area": "storia della scienza",
+  "contesto": "La soluzione di Karl Schwarzschild alle equazioni di Einstein (1916): lo spazio-tempo attorno a una massa sferica e l'idea di singolarità, a lungo considerata un artificio matematico."
+ },
+ {
+  "titolo": "Nascita della meccanica quantistica",
+  "area": "meccanica quantistica",
+  "contesto": "Da Planck a Bohr, Heisenberg, Schrödinger, de Broglie, Dirac, Born: quantizzazione, dualismo onda-particella, equazione d'onda, indeterminazione, interpretazione probabilistica."
+ },
+ {
+  "titolo": "Interpretazione di Copenaghen e problema della misura",
+  "area": "meccanica quantistica",
+  "contesto": "Le discussioni tra Bohr e Heisenberg su misura, complementarità e indeterminazione, e il dibattito ancora aperto sul significato fisico della teoria."
+ },
+ {
+  "titolo": "Congettura abc e teoria di Mochizuki",
+  "area": "storia della scienza",
+  "contesto": "Il tentativo di Shinichi Mochizuki di dimostrare la congettura abc con la teoria di Teichmüller inter-universale: una dimostrazione che la comunità matematica non riesce a verificare. Come si stabilisce che una dimostrazione è vera?"
+ },
+ {
+  "titolo": "Grothendieck e la rifondazione della matematica",
+  "area": "storia della scienza",
+  "contesto": "Il programma di Alexander Grothendieck: schemi, topos, teoria delle categorie come nuove fondamenta, e il suo successivo ritiro dalla comunità scientifica."
+ },
+ {
+  "titolo": "Fondamenti matematici della meccanica quantistica",
+  "area": "meccanica quantistica",
+  "contesto": "La formalizzazione assiomatica di von Neumann (spazi di Hilbert, operatori, teoria della misura) e il contributo di Dirac."
+ },
+ {
+  "titolo": "Teoremi di incompletezza di Gödel",
+  "area": "calcolo, computer e IA",
+  "contesto": "I limiti della dimostrabilità nei sistemi formali (1931) e le loro conseguenze, reali e presunte, per la matematica, il calcolo e l'idea di ragione."
+ },
+ {
+  "titolo": "Progetto Manhattan",
+  "area": "etica della scienza",
+  "contesto": "Il programma per la bomba atomica (Oppenheimer, Fermi, Feynman, von Neumann): organizzazione della grande scienza e dilemma morale dei fisici. Solo storia ed etica, nessun dettaglio tecnico."
+ },
+ {
+  "titolo": "Calcolo numerico delle onde d'urto",
+  "area": "calcolo, computer e IA",
+  "contesto": "Il lavoro di von Neumann sulla modellizzazione matematica di onde d'urto e fluidodinamica: la nascita della simulazione numerica come terzo modo di fare scienza, accanto a teoria ed esperimento."
+ },
+ {
+  "titolo": "Bomba all'idrogeno e corsa agli armamenti",
+  "area": "etica della scienza",
+  "contesto": "Il dibattito sulla bomba termonucleare (Teller, Ulam, Oppenheimer) e la logica della deterrenza. Solo storia, politica ed etica, nessun dettaglio tecnico."
+ },
+ {
+  "titolo": "MANIAC e i primi calcolatori elettronici",
+  "area": "calcolo, computer e IA",
+  "contesto": "Il calcolatore costruito a Los Alamos (von Neumann, Metropolis): uno dei primi esempi di macchina a programma memorizzato."
+ },
+ {
+  "titolo": "Metodo Monte Carlo",
+  "area": "calcolo, computer e IA",
+  "contesto": "Campionamento casuale e simulazioni ripetute per risolvere problemi intrattabili analiticamente (Ulam, von Neumann, Metropolis), poi applicato a fisica, finanza, meteorologia e IA."
+ },
+ {
+  "titolo": "Previsioni meteorologiche numeriche",
+  "area": "calcolo, computer e IA",
+  "contesto": "Von Neumann, Charney e la prima simulazione dell'atmosfera al calcolatore: uno dei primi grandi usi civili del calcolo automatico, e i limiti della prevedibilità."
+ },
+ {
+  "titolo": "Teoria dei giochi",
+  "area": "calcolo, computer e IA",
+  "contesto": "La formalizzazione delle strategie razionali in conflitto e cooperazione (von Neumann, Morgenstern): applicazioni a economia, politica, biologia, e i limiti del modello di razionalità."
+ },
+ {
+  "titolo": "Architettura di von Neumann",
+  "area": "calcolo, computer e IA",
+  "contesto": "Il progetto del computer digitale universale a programma memorizzato, ispirato alla macchina di Turing: perché quasi tutti i computer sono ancora fatti così."
+ },
+ {
+  "titolo": "Automi auto-replicanti",
+  "area": "evoluzione e vita artificiale",
+  "contesto": "La teoria di von Neumann delle macchine capaci di riprodursi e gli automi cellulari: la logica della riproduzione prima della scoperta della struttura del DNA."
+ },
+ {
+  "titolo": "Simbiogenesi digitale di Barricelli",
+  "area": "evoluzione e vita artificiale",
+  "contesto": "Gli esperimenti di Nils Aall Barricelli sul MANIAC: organismi numerici che mutano, competono, parassitano e cooperano. La nascita della vita artificiale e dell'evoluzione simulata."
+ },
+ {
+  "titolo": "AlphaGo",
+  "area": "calcolo, computer e IA",
+  "contesto": "Il sistema di DeepMind che sconfigge Lee Sedol a go (2016) con reti neurali e ricerca ad albero: cosa ha mostrato sulla creatività e sull'intuizione delle macchine."
+ },
+ {
+  "titolo": "AlphaZero",
+  "area": "calcolo, computer e IA",
+  "contesto": "Il sistema che impara scacchi, shogi e go giocando soltanto contro se stesso, senza partite umane: conoscenza generata da zero."
+ },
+ {
+  "titolo": "Ricerca ad albero Monte Carlo",
+  "area": "calcolo, computer e IA",
+  "contesto": "L'algoritmo che esplora selettivamente le mosse possibili stimandone il valore con simulazioni: il legame tra il metodo Monte Carlo di Los Alamos e l'IA moderna."
+ },
+ {
+  "titolo": "Apprendimento per auto-gioco",
+  "area": "calcolo, computer e IA",
+  "contesto": "L'addestramento in cui un'IA migliora generando e valutando da sola le proprie partite: apprendimento per rinforzo senza maestro umano, e cosa dice su come nasce la conoscenza."
+ },
+ {
+  "titolo": "Le quattro teorie di Deutsch",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "La tesi di David Deutsch in «La trama della realtà»: fisica quantistica, evoluzione, computazione ed epistemologia formano insieme una spiegazione unitaria della realtà. Regge?"
+ },
+ {
+  "titolo": "Interpretazione a molti mondi",
+  "area": "meccanica quantistica",
+  "contesto": "L'interpretazione di Everett della meccanica quantistica, difesa da Deutsch: ogni ramificazione corrisponde a universi coesistenti. Argomenti a favore e obiezioni (probabilità, verificabilità)."
+ },
+ {
+  "titolo": "Evoluzione come creazione di conoscenza",
+  "area": "evoluzione e vita artificiale",
+  "contesto": "Darwin, Dawkins e la lettura di Deutsch: la selezione naturale come processo che genera e accumula conoscenza adattiva nei replicatori."
+ },
+ {
+  "titolo": "Universalità della computazione",
+  "area": "calcolo, computer e IA",
+  "contesto": "La macchina universale di Turing e il principio di Church-Turing-Deutsch: esistono macchine capaci di calcolare tutto ciò che è fisicamente calcolabile."
+ },
+ {
+  "titolo": "Epistemologia di Popper",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "Falsificabilità, congetture e confutazioni: la conoscenza cresce per tentativi ed eliminazione degli errori. Le critiche di Kuhn e dei successori."
+ },
+ {
+  "titolo": "Realtà virtuale e limiti della simulazione",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "L'idea di Deutsch di un generatore universale di realtà virtuale: cosa può essere simulato, con quale fedeltà, e cosa ne segue per il rapporto tra calcolo e realtà."
+ },
+ {
+  "titolo": "Computer quantistico",
+  "area": "meccanica quantistica",
+  "contesto": "Il calcolo quantistico (Deutsch, algoritmo di Shor per la fattorizzazione): cosa può fare che un computer classico non può, e a che punto sono le macchine reali."
+ },
+ {
+  "titolo": "Viaggi nel tempo e curve temporali chiuse",
+  "area": "meccanica quantistica",
+  "contesto": "Il modello di Deutsch delle curve temporali chiuse nella meccanica quantistica: paradossi, coerenza logica e conseguenze per la computazione."
+ },
+ {
+  "titolo": "Natura della matematica",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "La matematica è scoperta o inventata? La posizione di Deutsch (la conoscenza matematica è congetturale e dipende dalla fisica) e l'«irragionevole efficacia» della matematica nelle scienze."
+ },
+ {
+  "titolo": "Vita e conoscenza nell'universo",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "La tesi di Deutsch sul significato della vita: un fenomeno fisicamente rilevante perché crea conoscenza e trasforma l'ambiente, non un dettaglio cosmico."
+ },
+ {
+  "titolo": "Punto Omega e futuro della computazione",
+  "area": "filosofia della mente e della realtà",
+  "contesto": "L'ipotesi di Frank Tipler discussa da Deutsch, e le alternative di Dyson: i limiti fisici ultimi del calcolo e il destino dell'intelligenza in un universo che invecchia. Cosa ne resta dopo la scoperta dell'espansione accelerata."
+ }
+]

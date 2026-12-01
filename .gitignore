@@ -1,0 +1,4 @@
+.env
+dati/
+__pycache__/
+*.log

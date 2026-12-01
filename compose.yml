@@ -1,0 +1,39 @@
+services:
+  unia:
+    build: .
+    container_name: unia
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://unia:${POSTGRES_PASSWORD}@unia-db:5432/unia
+    volumes:
+      - ./dati:/data
+    depends_on:
+      unia-db:
+        condition: service_healthy
+      unia-gotenberg:
+        condition: service_started
+
+  unia-gotenberg:
+    image: gotenberg/gotenberg:8
+    container_name: unia-gotenberg
+    restart: unless-stopped
+
+  unia-db:
+    image: pgvector/pgvector:pg16
+    container_name: unia-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: unia
+      POSTGRES_DB: unia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - unia-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U unia -d unia"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  unia-db:

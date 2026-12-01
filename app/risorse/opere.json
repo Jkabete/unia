@@ -1,0 +1,48 @@
+{
+  "storia della scienza": [
+    "Thomas Kuhn, La struttura delle rivoluzioni scientifiche",
+    "Karl Popper, Logica della scoperta scientifica",
+    "Helge Kragh, Quantum Generations: A History of Physics in the Twentieth Century",
+    "Abraham Pais, Subtle Is the Lord (biografia scientifica di Einstein)",
+    "James Gleick, Genius: The Life and Science of Richard Feynman",
+    "Benjamín Labatut, Quando abbiamo smesso di capire il mondo"
+  ],
+  "meccanica quantistica": [
+    "David J. Griffiths, Introduction to Quantum Mechanics",
+    "Leonard Susskind e Art Friedman, Quantum Mechanics: The Theoretical Minimum",
+    "John von Neumann, Mathematical Foundations of Quantum Mechanics",
+    "John Stewart Bell, Speakable and Unspeakable in Quantum Mechanics",
+    "Niels Bohr e Werner Heisenberg, scritti su misura, complementarità e indeterminazione"
+  ],
+  "calcolo, computer e IA": [
+    "Alan Turing, Computing Machinery and Intelligence (1950)",
+    "Alan Turing, On Computable Numbers (1936)",
+    "John von Neumann, The Computer and the Brain",
+    "Stuart Russell e Peter Norvig, Artificial Intelligence: A Modern Approach",
+    "Michael Nielsen, Neural Networks and Deep Learning",
+    "David Silver et al., Mastering the Game of Go with Deep Neural Networks and Tree Search (Nature, 2016)",
+    "David Silver et al., Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+    "Benjamín Labatut, Maniac"
+  ],
+  "evoluzione e vita artificiale": [
+    "Charles Darwin, L'origine delle specie",
+    "Richard Dawkins, Il gene egoista",
+    "John Maynard Smith e Eörs Szathmáry, The Major Transitions in Evolution",
+    "John von Neumann, Theory of Self-Reproducing Automata"
+  ],
+  "etica della scienza": [
+    "Richard Rhodes, The Making of the Atomic Bomb",
+    "Richard Rhodes, Dark Sun: The Making of the Hydrogen Bomb",
+    "Robert Jungk, Più chiare di mille soli (alcune interpretazioni sono datate)",
+    "J. Robert Oppenheimer, discorsi e interviste",
+    "Hannah Arendt, Eichmann in Gerusalemme"
+  ],
+  "filosofia della mente e della realtà": [
+    "David Deutsch, La trama della realtà",
+    "David Deutsch, L'inizio dell'infinito",
+    "Karl Popper, Congetture e confutazioni",
+    "Daniel Dennett, La mente spiegata",
+    "Douglas Hofstadter, Gödel, Escher, Bach",
+    "Nick Bostrom, Superintelligence (tesi discusse, da leggere in modo critico)"
+  ]
+}
